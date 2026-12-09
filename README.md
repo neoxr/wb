@@ -5,6 +5,8 @@ A lightweight, developer-friendly WhatsApp bot library built on top of [Baileys]
 > [!WARNING]
 > Starting from **version 6**, this module was refactored. Some functions may be missing or changed, and **only ESM plugins (ECMAScript Modules) are supported**.
 
+![NPM Downloads](https://img.shields.io/npm/dw/%40neoxr%2Fwb)
+
 <p align="center"><img width="100%" src="https://raw.githubusercontent.com/neoxr/neoxr/refs/heads/main/wb.png" alt="Preview" /></p>
 
 ## Table of Contents
